@@ -20,8 +20,8 @@
     </nav>
   </div>
   <div class="portrait-scene">
-    <img class="portrait" src="/portrait-cutout-v2.png" alt="Lautaro Amengual" width="880" height="1194" fetchpriority="high" />
-    <img class="portrait portrait-light" src="/personalportrait.jpeg" alt="Lautaro Amengual" width="880" height="1194" fetchpriority="high" />
+    <img class="portrait" src="/portrait-cutout-v2.png" srcset="/portrait-cutout-v2-440.png 440w, /portrait-cutout-v2-660.png 660w, /portrait-cutout-v2.png 880w" sizes="(max-width: 28rem) calc(100vw - 2rem), (max-width: 48rem) 26rem, 35.65rem" alt="Lautaro Amengual" width="880" height="1194" loading="lazy" fetchpriority="high" />
+    <img class="portrait portrait-light" src="/personalportrait.jpeg" srcset="/personalportrait-440.jpeg 440w, /personalportrait-660.jpeg 660w, /personalportrait.jpeg 880w" sizes="(max-width: 28rem) calc(100vw - 2rem), (max-width: 48rem) 26rem, 35.65rem" alt="Lautaro Amengual" width="880" height="1194" loading="lazy" fetchpriority="high" />
   </div>
 </section>
 
