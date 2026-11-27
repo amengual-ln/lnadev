@@ -1,5 +1,9 @@
 # create-svelte
 
+## Christmas mode
+
+Set `CHRISTMAS_MODE` in `src/lib/config.js` to `true` or `false`, then rebuild. It controls the Santa portrait, warm backdrop and snowfall together; `false` restores the original appearance. Snow is lighter on mobile and hidden for reduced-motion preferences. Run `node scripts/check-christmas.mjs` to check both configurations.
+
 ## Portfolio content and CV
 
 Edit `src/jobs.js` to update public employment history. The landing and the on-demand `/cv.pdf` route read the same jobs; the PDF is generated for each request. Run `npm run check:cv` to verify PDF generation locally.

@@ -1,5 +1,9 @@
 <script>
   import { JOBS } from '../jobs.js';
+  import { CHRISTMAS_MODE } from '$lib/config.js';
+
+  const portrait = CHRISTMAS_MODE ? 'portrait-christmas' : 'portrait-cutout-v2';
+  const lightPortrait = CHRISTMAS_MODE ? 'portrait-christmas-light' : 'personalportrait';
 </script>
 
 <section class="intro shell" id="home">
@@ -19,9 +23,9 @@
       <a href="https://www.linkedin.com/in/lautaroamengual" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
     </nav>
   </div>
-  <div class="portrait-scene">
-    <img class="portrait" src="/portrait-cutout-v2.png" srcset="/portrait-cutout-v2-440.png 440w, /portrait-cutout-v2-660.png 660w, /portrait-cutout-v2.png 880w" sizes="(max-width: 28rem) calc(100vw - 2rem), (max-width: 48rem) 26rem, 35.65rem" alt="Lautaro Amengual" width="880" height="1194" loading="lazy" fetchpriority="high" />
-    <img class="portrait portrait-light" src="/personalportrait.jpeg" srcset="/personalportrait-440.jpeg 440w, /personalportrait-660.jpeg 660w, /personalportrait.jpeg 880w" sizes="(max-width: 28rem) calc(100vw - 2rem), (max-width: 48rem) 26rem, 35.65rem" alt="Lautaro Amengual" width="880" height="1194" loading="lazy" fetchpriority="high" />
+  <div class="portrait-scene" class:christmas={CHRISTMAS_MODE}>
+    <img class="portrait" src="/{portrait}.png" srcset="/{portrait}-440.png 440w, /{portrait}-660.png 660w, /{portrait}.png 880w" sizes="(max-width: 28rem) calc(100vw - 2rem), (max-width: 48rem) 26rem, 35.65rem" alt={CHRISTMAS_MODE ? 'Lautaro Amengual wearing a Santa hat and holding a lit sparkler' : 'Lautaro Amengual'} width="880" height="1194" loading="lazy" fetchpriority="high" />
+    <img class="portrait portrait-light" src="/{lightPortrait}.jpeg" srcset="/{lightPortrait}-440.jpeg 440w, /{lightPortrait}-660.jpeg 660w, /{lightPortrait}.jpeg 880w" sizes="(max-width: 28rem) calc(100vw - 2rem), (max-width: 48rem) 26rem, 35.65rem" alt={CHRISTMAS_MODE ? 'Lautaro Amengual wearing a Santa hat and holding a lit sparkler' : 'Lautaro Amengual'} width="880" height="1194" loading="lazy" fetchpriority="high" />
   </div>
 </section>
 
@@ -33,6 +37,7 @@
   .portrait-scene::before { content: ''; position: absolute; inset: 0 -10rem -8rem -7rem; z-index: -1; background: radial-gradient(ellipse 38% 48% at 42% 52%, var(--color-accent-soft), transparent 100%), radial-gradient(ellipse 34% 42% at 61% 70%, var(--color-accent-soft), transparent 100%), radial-gradient(ellipse 28% 35% at 47% 79%, var(--color-accent-soft), transparent 100%); animation: drift 12s ease-in-out infinite alternate; }
   .portrait { display: block; width: 115%; max-width: none; max-height: 39rem; height: auto; object-fit: contain; object-position: center bottom; justify-self: center; animation: enter var(--dur-slow) var(--ease-out) both; animation-delay: calc(var(--dur-fast) * 2); }
   .portrait-light { display: none; }
+  .portrait-scene.christmas { --color-accent-soft: oklch(42% 0.065 75 / 0.38); }
   :global(html:not(.dark)) .portrait:not(.portrait-light) { display: none; }
   :global(html:not(.dark)) .portrait-light { display: block; clip-path: inset(0 0 8% 0); }
   :global(html:not(.dark)) .portrait-scene::before { display: none; }
