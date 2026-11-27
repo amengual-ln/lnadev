@@ -16,7 +16,7 @@ export const JOBS = [
         position: 'Front-end Engineer',
         from: 'Feb 2024',
         to: 'Dec 2025',
-        description: 'I worked on the frontend of Voi<3, a platform for creating audio ad campaigns, developing interfaces and features with a cross-functional team.',
+        description: 'I developed frontend features and integrated AI into product workflows for Voi<3, an audio advertising platform, working with a cross-functional team.',
         skills: ['react', 'next', 'js'],
     },
     {
