@@ -6,7 +6,7 @@ export const JOBS = [
         position: 'Front-end Engineer',
         from: 'Dec 2025',
         to: 'Present',
-        description: 'As part of the platforms team, I help design and maintain the shared frontend foundation used across Mercado Libre’s product ecosystem. I focus on building tools and components that streamline development workflows, improve consistency, and enable scalable, high-quality user experiences.',
+        description: 'On the platforms team, I help design and maintain shared frontend tools and components used across Mercado Libre’s products, giving development teams a consistent foundation to build on.',
         skills: ['react', 'next', 'js'],
     },
     {
@@ -16,7 +16,7 @@ export const JOBS = [
         position: 'Front-end Engineer',
         from: 'Feb 2024',
         to: 'Dec 2025',
-        description: 'I contributed to the development of the Voi<3 platform, focusing on intuitive user interfaces for generating audio ad campaigns. I collaborated with a cross-functional team on the user experience and new features.',
+        description: 'I worked on the frontend of Voi<3, a platform for creating audio ad campaigns, developing interfaces and features with a cross-functional team.',
         skills: ['react', 'next', 'js'],
     },
     {
@@ -26,7 +26,7 @@ export const JOBS = [
         position: 'Front-end Engineer',
         from: 'Feb 2023',
         to: 'Jul 2024',
-        description: 'I developed and updated solutions for the IT talent acquisition area. Implemented best practices and refactors to enhance code quality and user experience.',
+        description: 'I developed and maintained IT recruitment tools, refactoring existing code to improve code quality and user experience.',
         skills: ['vue', 'nuxt', 'js'],
     },
     {
@@ -36,7 +36,7 @@ export const JOBS = [
         position: 'JS Mentor',
         from: 'Jun 2022',
         to: 'Jun 2024',
-        description: 'I guided and mentored over a thousand students in their introduction to programming with JavaScript, from foundational concepts to the completion of a comprehensive final project. My efforts were consistently recognized with multiple accolades, highlighting my dedication and effectiveness as a mentor.',
+        description: 'I mentored more than 1,000 students learning JavaScript, from programming fundamentals through their final projects, and received multiple recognitions for my mentoring.',
         skills: ['js'],
     },
     {
@@ -46,7 +46,7 @@ export const JOBS = [
         position: 'Fullstack Developer',
         from: 'Oct 2018',
         to: 'Oct 2020',
-        description: 'I contributed to the migration and modernization of a comprehensive management system, transitioning from PHP with Twig views to Laravel and Vue 2. I implemented new tools for the Biblioteca del Congreso de La Nación (National Congress Library) and the Municipio de San Fernando (Municipality of San Fernando), including an entry system for the Library and a strategic dashboard for the Municipality.',
+        description: 'I helped migrate a management system from PHP and Twig to Laravel and Vue 2. I also built an entry system for the Biblioteca del Congreso de la Nación and a strategic dashboard for the Municipality of San Fernando.',
         skills: ['vue', 'js', 'php'],
     }
 ]
